@@ -1,0 +1,477 @@
+{
+  "rule": "gap = abs(X-Y)/max(abs(X),abs(Y)); differs when gap > 0.1 and abs(X-Y) >= 10.0 USD",
+  "all": {
+    "wallets": 1000,
+    "A_vs_B_differ_all": {
+      "wallets": 742,
+      "of": 1000,
+      "share": 0.742
+    },
+    "A_vs_B_differ_inwin": {
+      "wallets": 660,
+      "of": 1000,
+      "share": 0.66
+    },
+    "B_vs_C_differ_all": {
+      "wallets": 83,
+      "of": 1000,
+      "share": 0.083
+    },
+    "B_vs_C_differ_inwin": {
+      "wallets": 65,
+      "of": 1000,
+      "share": 0.065
+    },
+    "A_vs_B_opposite_sign_all": {
+      "wallets": 281,
+      "of": 1000,
+      "share": 0.281
+    },
+    "A_vs_B_opposite_sign_inwin": {
+      "wallets": 222,
+      "of": 1000,
+      "share": 0.222
+    },
+    "A_negative_B_positive": {
+      "wallets": 178,
+      "of": 1000,
+      "share": 0.178
+    },
+    "A_positive_B_negative": {
+      "wallets": 103,
+      "of": 1000,
+      "share": 0.103
+    },
+    "any_unknown_cost_sell": {
+      "wallets": 784,
+      "of": 1000,
+      "share": 0.784
+    },
+    "median_unknown_cost_share_of_sell_proceeds": {
+      "value": 0.0439,
+      "wallets": 784
+    },
+    "naive_row_cash_flow_differs_from_A": {
+      "wallets": 523,
+      "of": 1000,
+      "share": 0.523
+    },
+    "naive_zero_cost_differs_from_B": {
+      "wallets": 605,
+      "of": 1000,
+      "share": 0.605
+    },
+    "rows_per_tx": {
+      "median": 1.307,
+      "p90": 2.501,
+      "wallets": 1000
+    },
+    "txs_with_2plus_rows": {
+      "txs": 166965,
+      "of": 832338,
+      "share": 0.2006
+    },
+    "median_fees_share_of_abs_B": {
+      "value": 0.0016,
+      "wallets": 986
+    },
+    "median_open_cost_share_of_buy_cost": {
+      "value": 0.0706,
+      "wallets": 996
+    },
+    "tolerance_side_by_side": {
+      "tol_1e-5": {
+        "any_unknown_cost_sell": {
+          "wallets": 784,
+          "of": 1000,
+          "share": 0.784
+        },
+        "tokens_flagged_unknown_cost": 14301,
+        "A_vs_B_differ_inwin": {
+          "wallets": 660,
+          "of": 1000,
+          "share": 0.66
+        },
+        "B_vs_C_differ_inwin": {
+          "wallets": 65,
+          "of": 1000,
+          "share": 0.065
+        }
+      },
+      "tol_0": {
+        "any_unknown_cost_sell": {
+          "wallets": 923,
+          "of": 1000,
+          "share": 0.923
+        },
+        "tokens_flagged_unknown_cost": 19252,
+        "A_vs_B_differ_inwin": {
+          "wallets": 663,
+          "of": 1000,
+          "share": 0.663
+        },
+        "B_vs_C_differ_inwin": {
+          "wallets": 66,
+          "of": 1000,
+          "share": 0.066
+        }
+      }
+    }
+  },
+  "bands": {
+    "20-200": {
+      "wallets": 611,
+      "A_vs_B_differ_all": {
+        "wallets": 433,
+        "of": 611,
+        "share": 0.7087
+      },
+      "A_vs_B_differ_inwin": {
+        "wallets": 375,
+        "of": 611,
+        "share": 0.6137
+      },
+      "B_vs_C_differ_all": {
+        "wallets": 30,
+        "of": 611,
+        "share": 0.0491
+      },
+      "B_vs_C_differ_inwin": {
+        "wallets": 27,
+        "of": 611,
+        "share": 0.0442
+      },
+      "A_vs_B_opposite_sign_all": {
+        "wallets": 164,
+        "of": 611,
+        "share": 0.2684
+      },
+      "A_vs_B_opposite_sign_inwin": {
+        "wallets": 118,
+        "of": 611,
+        "share": 0.1931
+      },
+      "A_negative_B_positive": {
+        "wallets": 95,
+        "of": 611,
+        "share": 0.1555
+      },
+      "A_positive_B_negative": {
+        "wallets": 69,
+        "of": 611,
+        "share": 0.1129
+      },
+      "any_unknown_cost_sell": {
+        "wallets": 441,
+        "of": 611,
+        "share": 0.7218
+      },
+      "median_unknown_cost_share_of_sell_proceeds": {
+        "value": 0.0985,
+        "wallets": 441
+      },
+      "naive_row_cash_flow_differs_from_A": {
+        "wallets": 290,
+        "of": 611,
+        "share": 0.4746
+      },
+      "naive_zero_cost_differs_from_B": {
+        "wallets": 347,
+        "of": 611,
+        "share": 0.5679
+      },
+      "rows_per_tx": {
+        "median": 1.173,
+        "p90": 2.55,
+        "wallets": 611
+      },
+      "txs_with_2plus_rows": {
+        "txs": 7661,
+        "of": 33769,
+        "share": 0.2269
+      },
+      "median_fees_share_of_abs_B": {
+        "value": 0.0012,
+        "wallets": 604
+      },
+      "median_open_cost_share_of_buy_cost": {
+        "value": 0.1005,
+        "wallets": 609
+      },
+      "tolerance_side_by_side": {
+        "tol_1e-5": {
+          "any_unknown_cost_sell": {
+            "wallets": 441,
+            "of": 611,
+            "share": 0.7218
+          },
+          "tokens_flagged_unknown_cost": 2038,
+          "A_vs_B_differ_inwin": {
+            "wallets": 375,
+            "of": 611,
+            "share": 0.6137
+          },
+          "B_vs_C_differ_inwin": {
+            "wallets": 27,
+            "of": 611,
+            "share": 0.0442
+          }
+        },
+        "tol_0": {
+          "any_unknown_cost_sell": {
+            "wallets": 553,
+            "of": 611,
+            "share": 0.9051
+          },
+          "tokens_flagged_unknown_cost": 2917,
+          "A_vs_B_differ_inwin": {
+            "wallets": 375,
+            "of": 611,
+            "share": 0.6137
+          },
+          "B_vs_C_differ_inwin": {
+            "wallets": 27,
+            "of": 611,
+            "share": 0.0442
+          }
+        }
+      }
+    },
+    "200-2000": {
+      "wallets": 314,
+      "A_vs_B_differ_all": {
+        "wallets": 248,
+        "of": 314,
+        "share": 0.7898
+      },
+      "A_vs_B_differ_inwin": {
+        "wallets": 226,
+        "of": 314,
+        "share": 0.7197
+      },
+      "B_vs_C_differ_all": {
+        "wallets": 34,
+        "of": 314,
+        "share": 0.1083
+      },
+      "B_vs_C_differ_inwin": {
+        "wallets": 25,
+        "of": 314,
+        "share": 0.0796
+      },
+      "A_vs_B_opposite_sign_all": {
+        "wallets": 89,
+        "of": 314,
+        "share": 0.2834
+      },
+      "A_vs_B_opposite_sign_inwin": {
+        "wallets": 73,
+        "of": 314,
+        "share": 0.2325
+      },
+      "A_negative_B_positive": {
+        "wallets": 58,
+        "of": 314,
+        "share": 0.1847
+      },
+      "A_positive_B_negative": {
+        "wallets": 31,
+        "of": 314,
+        "share": 0.0987
+      },
+      "any_unknown_cost_sell": {
+        "wallets": 278,
+        "of": 314,
+        "share": 0.8854
+      },
+      "median_unknown_cost_share_of_sell_proceeds": {
+        "value": 0.0267,
+        "wallets": 278
+      },
+      "naive_row_cash_flow_differs_from_A": {
+        "wallets": 212,
+        "of": 314,
+        "share": 0.6752
+      },
+      "naive_zero_cost_differs_from_B": {
+        "wallets": 220,
+        "of": 314,
+        "share": 0.7006
+      },
+      "rows_per_tx": {
+        "median": 1.544,
+        "p90": 2.441,
+        "wallets": 314
+      },
+      "txs_with_2plus_rows": {
+        "txs": 37484,
+        "of": 131546,
+        "share": 0.2849
+      },
+      "median_fees_share_of_abs_B": {
+        "value": 0.0032,
+        "wallets": 311
+      },
+      "median_open_cost_share_of_buy_cost": {
+        "value": 0.0381,
+        "wallets": 312
+      },
+      "tolerance_side_by_side": {
+        "tol_1e-5": {
+          "any_unknown_cost_sell": {
+            "wallets": 278,
+            "of": 314,
+            "share": 0.8854
+          },
+          "tokens_flagged_unknown_cost": 4019,
+          "A_vs_B_differ_inwin": {
+            "wallets": 226,
+            "of": 314,
+            "share": 0.7197
+          },
+          "B_vs_C_differ_inwin": {
+            "wallets": 25,
+            "of": 314,
+            "share": 0.0796
+          }
+        },
+        "tol_0": {
+          "any_unknown_cost_sell": {
+            "wallets": 302,
+            "of": 314,
+            "share": 0.9618
+          },
+          "tokens_flagged_unknown_cost": 6209,
+          "A_vs_B_differ_inwin": {
+            "wallets": 228,
+            "of": 314,
+            "share": 0.7261
+          },
+          "B_vs_C_differ_inwin": {
+            "wallets": 26,
+            "of": 314,
+            "share": 0.0828
+          }
+        }
+      }
+    },
+    "2000+": {
+      "wallets": 75,
+      "A_vs_B_differ_all": {
+        "wallets": 61,
+        "of": 75,
+        "share": 0.8133
+      },
+      "A_vs_B_differ_inwin": {
+        "wallets": 59,
+        "of": 75,
+        "share": 0.7867
+      },
+      "B_vs_C_differ_all": {
+        "wallets": 19,
+        "of": 75,
+        "share": 0.2533
+      },
+      "B_vs_C_differ_inwin": {
+        "wallets": 13,
+        "of": 75,
+        "share": 0.1733
+      },
+      "A_vs_B_opposite_sign_all": {
+        "wallets": 28,
+        "of": 75,
+        "share": 0.3733
+      },
+      "A_vs_B_opposite_sign_inwin": {
+        "wallets": 31,
+        "of": 75,
+        "share": 0.4133
+      },
+      "A_negative_B_positive": {
+        "wallets": 25,
+        "of": 75,
+        "share": 0.3333
+      },
+      "A_positive_B_negative": {
+        "wallets": 3,
+        "of": 75,
+        "share": 0.04
+      },
+      "any_unknown_cost_sell": {
+        "wallets": 65,
+        "of": 75,
+        "share": 0.8667
+      },
+      "median_unknown_cost_share_of_sell_proceeds": {
+        "value": 0.007,
+        "wallets": 65
+      },
+      "naive_row_cash_flow_differs_from_A": {
+        "wallets": 21,
+        "of": 75,
+        "share": 0.28
+      },
+      "naive_zero_cost_differs_from_B": {
+        "wallets": 38,
+        "of": 75,
+        "share": 0.5067
+      },
+      "rows_per_tx": {
+        "median": 1.0,
+        "p90": 2.343,
+        "wallets": 75
+      },
+      "txs_with_2plus_rows": {
+        "txs": 121820,
+        "of": 667023,
+        "share": 0.1826
+      },
+      "median_fees_share_of_abs_B": {
+        "value": 0.0027,
+        "wallets": 71
+      },
+      "median_open_cost_share_of_buy_cost": {
+        "value": 0.0743,
+        "wallets": 75
+      },
+      "tolerance_side_by_side": {
+        "tol_1e-5": {
+          "any_unknown_cost_sell": {
+            "wallets": 65,
+            "of": 75,
+            "share": 0.8667
+          },
+          "tokens_flagged_unknown_cost": 8244,
+          "A_vs_B_differ_inwin": {
+            "wallets": 59,
+            "of": 75,
+            "share": 0.7867
+          },
+          "B_vs_C_differ_inwin": {
+            "wallets": 13,
+            "of": 75,
+            "share": 0.1733
+          }
+        },
+        "tol_0": {
+          "any_unknown_cost_sell": {
+            "wallets": 68,
+            "of": 75,
+            "share": 0.9067
+          },
+          "tokens_flagged_unknown_cost": 10126,
+          "A_vs_B_differ_inwin": {
+            "wallets": 60,
+            "of": 75,
+            "share": 0.8
+          },
+          "B_vs_C_differ_inwin": {
+            "wallets": 13,
+            "of": 75,
+            "share": 0.1733
+          }
+        }
+      }
+    }
+  }
+}

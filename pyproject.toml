@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wallet-pnl"
+version = "0.1.0"
+description = "Solana wallet trading profit from DEX trade rows: net cash flow, average cost and FIFO."
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+parquet = ["duckdb>=1.0"]
+
+[tool.setuptools]
+packages = ["wallet_pnl"]
