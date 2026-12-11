@@ -2,9 +2,9 @@
 
 Three ways to compute the profit and loss (PnL) of a Solana wallet from its DEX trades, as small tested Python functions. The package has no dependencies.
 
-We ran the three methods on 1,000 Solana wallets, on their trades from 11 November to 10 December 2026. Net cash flow and average cost gave different answers for 74% of the wallets. For 28%, one method showed a profit and the other showed a loss.
+We ran the three methods on 1,000 Solana wallets, on their trades from 11 November to 10 December 2026. Net cash flow and average cost gave different answers for 74% of the wallets. For 28%, one method showed a profit, and the other showed a loss.
 
-The full write-up is on the Bitquery blog: [Two PnL Methods Disagree on 74% of Solana Wallets](https://bitquery.io/blog/solana-wallet-pnl-methods).
+The full write-up is on the Bitquery blog: [Two PnL Methods Disagree on 74% of 1,000 Solana Wallets](https://bitquery.io/blog/solana-wallet-pnl-methods).
 
 ![Scatter chart of 1,000 Solana wallets: profit by net cash flow against profit by average cost. 281 wallets have a profit by one method and a loss by the other.](docs/pnl-method-gap.png)
 
@@ -73,11 +73,11 @@ The list `missing` holds the tokens that have no price. The function does not gu
 | Wallets by trade rows | Wallets | Net cash flow and average cost disagree | Sign changes | Average cost and FIFO disagree |
 | --- | --- | --- | --- | --- |
 | 20 to 200 | 611 | 71% | 27% | 5% |
-| 200 to 2,000 | 314 | 79% | 28% | 11% |
+| 201 to 2,000 | 314 | 79% | 28% | 11% |
 | More than 2,000 | 75 | 81% | 37% | 25% |
 | All | 1,000 | 74% | 28% | 8% |
 
-Two figures disagree when they are more than 10% and more than $10 apart. The wallet list is in [`data/wallets_1000.txt`](data/wallets_1000.txt) and the figures for each wallet are in [`data/per_wallet.csv`](data/per_wallet.csv).
+Two figures disagree when they are $10 or more apart and the gap is more than 10% of the larger figure. The wallet list is in [`data/wallets_1000.txt`](data/wallets_1000.txt) and the figures for each wallet are in [`data/per_wallet.csv`](data/per_wallet.csv).
 
 ## Run the tests
 
