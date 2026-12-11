@@ -4,7 +4,7 @@ Three ways to compute the profit and loss (PnL) of a Solana wallet from its DEX 
 
 We ran the three methods on 1,000 Solana wallets, on their trades from 11 November to 10 December 2026. Net cash flow and average cost gave different answers for 74% of the wallets. For 28%, one method showed a profit, and the other showed a loss.
 
-The full write-up is on the Bitquery blog: [Two PnL Methods Disagree on 74% of 1,000 Solana Wallets](https://bitquery.io/blog/solana-wallet-pnl-methods).
+The full write-up is on the Bitquery blog: [How to Calculate Solana Wallet PnL: 3 Methods, Code, Pros and Cons](https://bitquery.io/blog/solana-wallet-pnl-methods).
 
 ![Scatter chart of 1,000 Solana wallets: profit by net cash flow against profit by average cost. 281 wallets have a profit by one method and a loss by the other.](docs/pnl-method-gap.png)
 
